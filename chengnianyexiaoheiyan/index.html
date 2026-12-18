@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成年夜校黑岩_成年人夜间学习课程_成年夜校报名指南</title>
+<meta name="description" content="成年夜校黑岩是面向成年人的夜间学习品牌，提供实用技能课程、夜间学习社区与成长支持，帮助成年人下班后重新开始学习。">
+<meta name="keywords" content="成年夜校黑岩,成年人夜校,成年夜校课程,成年夜校报名">
+<link rel="canonical" href="https://www.heiyan-night-school.example/">
+<style>
+:root{
+  --ink:#141c2b;
+  --ink-2:#2b3a52;
+  --muted:#5d6b82;
+  --paper:#f5f7fb;
+  --card:#ffffff;
+  --primary:#2f5bea;
+  --primary-dark:#1f3fb5;
+  --accent:#ff7a45;
+  --line:#e2e8f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,28,43,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--ink);white-space:nowrap;
+}
+.logo span{color:var(--primary)}
+.nav-links{
+  display:flex;gap:1.1rem;margin-left:auto;list-style:none;padding:0;
+  font-size:.95rem;
+}
+.nav-links a{color:var(--ink-2);padding:.25rem .1rem;border-bottom:2px solid transparent}
+.nav-links a:hover{color:var(--primary-dark);border-bottom-color:var(--primary);text-decoration:none}
+.nav-links a:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:4px}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+@media(max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;flex-direction:column;gap:0;
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.5rem 1rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{border-top:1px solid var(--line)}
+  .nav-links a{display:block;padding:.8rem 0;border-bottom:0}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(47,91,234,.16),transparent 70%),
+    radial-gradient(700px 360px at 8% 92%,rgba(255,122,69,.14),transparent 70%),
+    linear-gradient(180deg,#ffffff 0%,#f2f6ff 100%);
+  padding:4rem 0 3.4rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#eef2ff;color:var(--primary-dark);
+  border-radius:999px;padding:.3rem .9rem;font-size:.82rem;font-weight:700;
+  margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(1.85rem,4vw,2.7rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--primary)}
+.hero .lead{font-size:1.03rem;color:var(--muted);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(47,91,234,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(47,91,234,.4);outline-offset:2px}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;
+  border-top:1px dashed var(--line);padding-top:1.2rem;
+}
+.hero-stats div{min-width:104px}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--primary-dark)}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero{padding:2.6rem 0 2.4rem}
+}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.section-head p{color:var(--muted);margin-bottom:0}
+.kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+
+/* feature grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 1px 0 rgba(20,28,43,.02);
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfdbf5}
+.card h3{font-size:1.05rem;margin-bottom:.45rem}
+.card p{color:var(--muted);font-size:.92rem;margin-bottom:0}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--primary-dark);
+  background:#eef2ff;border-radius:999px;padding:.15rem .6rem;margin-bottom:.7rem;
+}
+@media(max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .15s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700}
+.chip:focus-visible{outline:2px solid rgba(47,91,234,.4);outline-offset:2px}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+}
+.search input{
+  border:0;outline:0;font-size:.9rem;background:transparent;width:12rem;color:var(--ink);
+  font-family:inherit;
+}
+.search button{
+  border:0;background:var(--primary);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.search button:hover{background:var(--primary-dark)}
+.result-hint{font-size:.85rem;color:var(--muted);margin-bottom:1rem;display:none}
+@media(max-width:768px){
+  .search{margin-left:0;width:100%}
+  .search input{width:100%;flex:1}
+}
+
+/* course cards */
+.course{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.course:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.course figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#e9eef8}
+.course img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.course:hover img{transform:scale(1.05)}
+.course-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.course-body h3{font-size:1.05rem;margin:0}
+.course-body .meta{font-size:.82rem;color:var(--muted)}
+.course-body p{font-size:.9rem;color:var(--muted);margin:0}
+.course-actions{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+  transition:all .15s ease;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.mini-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.mini-btn:focus-visible{outline:2px solid rgba(47,91,234,.4);outline-offset:2px}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+caption{text-align:left;padding:1rem 1.1rem .5rem;color:var(--muted);font-size:.85rem}
+th,td{padding:.85rem 1.1rem;text-align:left;border-top:1px solid var(--line)}
+thead th{background:#f4f7fd;font-size:.85rem;color:var(--ink-2);border-top:0}
+tbody tr:hover{background:#fafcff}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  position:relative;padding-left:1.6rem;color:var(--muted);font-size:.95rem;
+}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.65rem;width:.6rem;height:.6rem;
+  border-radius:50%;background:var(--primary);box-shadow:0 0 0 4px rgba(47,91,234,.14);
+}
+.timeline li strong{display:block;color:var(--ink);font-size:1rem}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+.faq-q .icon{flex:0 0 auto;color:var(--primary);font-size:1.1rem;transition:transform .2s ease}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.05rem}
+.faq-a p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* voices */
+.voice{display:flex;gap:.9rem;align-items:flex-start}
+.voice img{
+  width:56px;height:56px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:2px solid #eef2ff;
+}
+.voice h3{font-size:.98rem;margin:0 0 .2rem}
+.voice .role{font-size:.8rem;color:var(--accent);font-weight:700}
+.voice p{font-size:.9rem;color:var(--muted);margin:.35rem 0 0}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#1f3fb5,#2f5bea 55%,#4f7bff);
+  color:#fff;border-radius:var(--radius);padding:2.4rem 2rem;text-align:center;
+  box-shadow:0 18px 40px rgba(31,63,181,.28);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-band p{color:rgba(255,255,255,.85);max-width:40rem;margin:0 auto 1.3rem}
+.cta-band .btn-ghost{background:#fff;border-color:transparent;color:var(--primary-dark)}
+.cta-band .btn-ghost:hover{background:#eef2ff}
+
+/* footer */
+.site-footer{background:#101827;color:#c3cddf;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer p{font-size:.88rem;color:#9aa8bf}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c3cddf}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8391a9;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+@media(max-width:768px){.footer-grid{grid-template-columns:1fr;gap:1.4rem}}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:100;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--primary-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--primary);color:#fff}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">成年夜校<span>黑岩</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">品牌理念</a></li>
+      <li><a href="#courses">课程方向</a></li>
+      <li><a href="#schedule">夜间课表</a></li>
+      <li><a href="#route">学习路径</a></li>
+      <li><a href="#voices">学员故事</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">面向成年人的夜间学习</span>
+        <h1>成年夜校黑岩：让<em>成年人</em>在夜里重新学会一件事</h1>
+        <p class="lead">下班之后的两小时，属于成年人自己。成年夜校黑岩把系统课程、陪伴式答疑和真实项目放进夜间课堂，让想要改变的成年人不必辞职、不必挤时间，就能稳稳地开始学习。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看课程方向</a>
+          <a class="btn btn-ghost" href="#schedule">查看夜间课表</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4 类</strong><span>实用学习方向</span></div>
+          <div><strong>19:30</strong><span>常规开课时段</span></div>
+          <div><strong>120+</strong><span>在学成年人</span></div>
+          <div><strong>12 期</strong><span>年度班级批次</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="成年人在夜晚的教室里围坐学习与讨论" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2>为什么成年夜校黑岩存在</h2>
+        <p>成年人学习最大的阻力不是智商，而是时间碎片、无人陪伴和缺少真实反馈。成年夜校黑岩把这三件事拆开处理：固定夜间时段、固定同班伙伴、固定项目输出。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">时间友好</span>
+          <h3>不占用白天工作</h3>
+          <p>课程集中在工作日晚间和周末上午，成年人可以按自己的下班节奏选班，错过直播也能在次日回看记录，避免因为加班而掉队。</p>
+        </article>
+        <article class="card">
+          <span class="tag">同伴学习</span>
+          <h3>小班陪跑，不孤军奋战</h3>
+          <p>每个班级控制在二十人左右，成年人之间有相似的生活压力，互相督促比单向听课更容易坚持到课程结束。</p>
+        </article>
+        <article class="card">
+          <span class="tag">项目输出</span>
+          <h3>结课要有拿得出手的东西</h3>
+          <p>成年夜校黑岩不以听课时长为成绩，而是要求每位成年人交出一份可展示的成果，写进简历，也能讲给同事听。</p>
+        </article>
+        <article class="card">
+          <span class="tag">零基础可入</span>
+          <h3>从工具使用讲起</h3>
+          <p>很多成年人离开课堂多年，对学习本身感到生疏。课程从最基础的操作与思维训练开始，先把节奏找回来。</p>
+        </article>
+        <article class="card">
+          <span class="tag">地域灵活</span>
+          <h3>线下小站与线上同步</h3>
+          <p>成年夜校黑岩在多个城市设有夜间学习小站，同时也保留线上直播与录播，让外地成年人同样可以加入同一班级。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容克制</span>
+          <h3>只讲用得上的部分</h3>
+          <p>拒绝堆砌术语与无用理论。每一节课都标注“学完之后能做什么”，成年人可以把时间花在真正需要的内容上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Courses</span>
+        <h2>四类面向成年人的夜间课程</h2>
+        <p>按兴趣与职业需要筛选，点击标签查看对应课程方向；也可以用搜索框直接查找课程名称或关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="课程标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部课程</button>
+        <button class="chip" data-filter="office" aria-pressed="false">办公与效率</button>
+        <button class="chip" data-filter="design" aria-pressed="false">视觉与设计</button>
+        <button class="chip" data-filter="language" aria-pressed="false">语言与表达</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活与兴趣</button>
+        <label class="search">
+          <input type="search" id="courseSearch" placeholder="搜索课程，例如：表格、摄影" aria-label="搜索课程">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+      <p class="result-hint" id="resultHint"></p>
+
+      <div class="grid grid-3" id="courseGrid">
+
+        <article class="course" data-cat="office" data-keywords="表格 数据 办公 效率 excel">
+          <figure><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80" alt="成年人在夜间课堂练习表格与数据整理" loading="lazy" width="700" height="440"></figure>
+          <div class="course-body">
+            <h3>表格与数据整理实战</h3>
+            <p class="meta">8 周 · 每周二、周四 19:30</p>
+            <p>从零搭建一张能自动汇总的工作表，成年人学会清洗数据、设计看板，把每周汇报时间压缩一半。</p>
+            <div class="course-actions">
+              <button class="mini-btn like-btn" type="button" data-count="36">赞 36</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="design" data-keywords="摄影 构图 图片 视觉">
+          <figure><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=80" alt="夜晚使用相机拍摄的成年人专注取景" loading="lazy" width="700" height="440"></figure>
+          <div class="course-body">
+            <h3>手机与相机影像入门</h3>
+            <p class="meta">6 周 · 每周三 19:30</p>
+            <p>讲清曝光、构图与光线三件事，成年人在城市夜晚完成一组属于自己的街拍作品集。</p>
+            <div class="course-actions">
+              <button class="mini-btn like-btn" type="button" data-count="54">赞 54</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="language" data-keywords="英语 口语 表达 沟通">
+          <figure><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=80" alt="成年人在夜间小组中练习英语口语表达" loading="lazy" width="700" height="440"></figure>
+          <div class="course-body">
+            <h3>成年人职场口语表达</h3>
+            <p class="meta">10 周 · 每周一 19:30</p>
+            <p>围绕开会、汇报、寒暄等真实场景进行角色练习，帮助成年人开口说、把话说清楚。</p>
+            <div class="course-actions">
+              <button class="mini-btn like-btn" type="button" data-count="41">赞 41</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="office" data-keywords="写作 文档 表达 汇报">
+          <figure><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=80" alt="成年人在台灯下整理文稿与笔记" loading="lazy" width="700" height="440"></figure>
+          <div class="course-body">
+            <h3>结构化写作与文档能力</h3>
+            <p class="meta">6 周 · 每周四 19:30</p>
+            <p>从一句话结论到一份完整方案，成年人系统练习如何把想法写清楚，让别人一眼看懂重点。</p>
+            <div class="course-actions">
+              <button class="mini-btn like-btn" type="button" data-count="29">赞 29</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="design" data-keywords="设计 排版 海报 审美">
+          <figure><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=700&q=80" alt="成年人在屏幕上进行版式设计练习" loading="lazy" width="700" height="440"></figure>
+          <div class="course-body">
+            <h3>日常版式与海报设计</h3>
+            <p class="meta">7 周 · 每周五 19:30</p>
+            <p>掌握字体、留白与配色规律，成年人可以在短时间内做出干净耐看的活动海报与商品图。</p>
+            <div class="course-actions">
+              <button class="mini-btn like-btn" type="button" data-count="47">赞 47</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="life" data-keywords="烘焙 生活 手作 兴趣">
+          <figure><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=80" alt="成年人在夜间课堂学习制作面包与点心" loading="lazy" width="700" height="440"></figure>
+          <div class="course-body">
+            <h3>周末烘焙与手作体验</h3>
+            <p class="meta">4 周 · 每周六 14:00</p>
+            <p>从面团基础到成型烘烤，成年人在轻松的氛围里完成一项手艺，把夜晚和周末还给生活。</p>
+            <div class="course-actions">
+              <button class="mini-btn like-btn" type="button" data-count="63">赞 63</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Schedule</span>
+        <h2>成年夜校黑岩夜间课表与节奏</h2>
+        <p>课表按周固定发布，成年人可以提前规划自己的晚间时间。遇节假日顺延，具体安排会在班级群里提前一周通知。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>2026 年夜间常规班时间示意</caption>
+          <thead>
+            <tr><th scope="col">星期</th><th scope="col">开课时段</th><th scope="col">课程方向</th><th scope="col">形式</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>周一</td><td>19:30 - 21:00</td><td>职场口语表达</td><td>线上直播 + 线下小站</td></tr>
+            <tr><td>周二</td><td>19:30 - 21:00</td><td>表格与数据整理</td><td>线下小站为主</td></tr>
+            <tr><td>周三</td><td>19:30 - 21:00</td><td>相机影像入门</td><td>线下小站 + 外拍</td></tr>
+            <tr><td>周四</td><td>19:30 - 21:00</td><td>结构化写作</td><td>线上直播</td></tr>
+            <tr><td>周五</td><td>19:30 - 21:00</td><td>版式与海报设计</td><td>线上直播 + 作业讲评</td></tr>
+            <tr><td>周六</td><td>14:00 - 16:30</td><td>烘焙与手作</td><td>线下体验课</td></tr>
+            <tr><td>周日</td><td>10:00 - 11:30</td><td>班级答疑与复盘</td><td>线上开放答疑</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Path</span>
+        <h2>成年人从报名到结课的四步路径</h2>
+        <p>成年夜校黑岩把整个学习过程拆成可预期的小步骤，让成年人清楚知道自己现在走到哪一步。</p>
+      </div>
+      <div class="grid grid-2">
+        <ol class="timeline">
+          <li><strong>第一步：测评与选班</strong>用十分钟填写学习目标与可支配时间，教务据此推荐合适的夜间班级，避免选到难度不匹配的课。</li>
+          <li><strong>第二步：试听与入班</strong>成年人可以先参加一次试听，确认节奏和老师风格后再缴费，入班后建立同班伙伴关系。</li>
+        </ol>
+        <ol class="timeline" start="3">
+          <li><strong>第三步：持续练习与答疑</strong>每周课后有配套练习，班主任在群里跟进完成情况，遇到卡点可以在开放答疑时段集中解决。</li>
+          <li><strong>第四步：结课作品与展示</strong>完成一份可以展示的成果，成年人在结课分享会上向同学讲解，把学习成果真正转化成可见能力。</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2>学员与老师怎么说</h2>
+        <p>成年人的学习故事往往很朴素：一段坚持，一次改变，一个重新开始。以下是来自成年夜校黑岩不同班级的真实反馈整理。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card voice">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=80" alt="学员陈女士的肖像" loading="lazy" width="160" height="160">
+          <div>
+            <h3>陈女士</h3>
+            <p class="role">表格与数据班 · 财务岗位</p>
+            <p>以前做月报要花一整晚，学完这八周，我做的自动汇总表让整个小组省了两天时间，成年人学东西只要方法对，真的很快。</p>
+          </div>
+        </article>
+        <article class="card voice">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt="学员林先生的肖像" loading="lazy" width="160" height="160">
+          <div>
+            <h3>林先生</h3>
+            <p class="role">影像入门班 · 产品经理</p>
+            <p>下班后背着相机走一段街，拍完再回班里讲评，成年人的夜晚原来可以这样过。结课的作品集还帮我在公司内部做了分享。</p>
+          </div>
+        </article>
+        <article class="card voice">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=160&q=80" alt="讲师周老师的肖像" loading="lazy" width="160" height="160">
+          <div>
+            <h3>周老师</h3>
+            <p class="role">成年夜校黑岩 主讲讲师</p>
+            <p>成年人来上课，最怕的不是学不会，而是没人告诉他“这一步做对了”。所以我更在意每次作业后的具体反馈。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>成年人常问的几个问题</h2>
+        <p>点击问题展开查看回答。若还有疑问，可以在页面底部留言或到线下小站咨询。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成年夜校黑岩适合完全没有基础的成年人吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>适合。每一门课程都从最基础的操作讲起，前两周会留出足够时间让成年人熟悉工具和节奏，不要求任何前置经验。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">晚上时间不稳定，经常加班怎么办？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>所有直播课程都提供回看，课后练习有固定的提交窗口。成年人可以根据自己的节奏补课，班主任会协助调整进度。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在外地也可以参加成年夜校吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可以。线上直播班面向全国开放，教材与作业统一发放，外地成年人同样能参与班级讨论和结课展示。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">课程费用如何计算，可以分期吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>不同方向与课时长度对应不同费用，报名页会列明全部项目。支持一次性缴费与分期两种方式，具体以当期班级说明为准。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">结课后能获得什么？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>每位成年人会完成一份可展示的作品或方案，并获得学习记录与讲师点评，方便用于简历和日常工作中的自我证明。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把今晚的两小时，留给自己的成长</h2>
+        <p>成年夜校黑岩每月开放新一批夜间班级，适合想要系统学习又不想打乱生活节奏的成年人。留下联系方式或前往线下小站，了解最近的排课安排。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-ghost" type="button" id="subscribeBtn">预约试听</button>
+          <button class="btn btn-primary" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>成年夜校黑岩</h3>
+        <p>面向成年人的夜间学习品牌，专注实用课程、同伴陪伴与可展示的学习成果，让成年人在下班后重新拥有学习的机会。</p>
+      </div>
+      <div>
+        <h3>快速链接</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#courses">课程方向</a></li>
+          <li><a href="#schedule">夜间课表</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与到访</h3>
+        <ul>
+          <li>咨询时间：周一至周六 14:00 - 21:30</li>
+          <li>线下小站：城市夜间学习空间</li>
+          <li>线上答疑：每周日晚 10:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 成年夜校黑岩 · 成年人夜间学习品牌</span>
+      <span>成年夜校黑岩 关键词：成年人 夜校 黑岩</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "成年夜校黑岩",
+  "description": "成年夜校黑岩是面向成年人的夜间学习品牌，提供实用技能课程、夜间学习社区与成长支持。",
+  "url": "https://www.heiyan-night-school.example/",
+  "sameAs": [],
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  links.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 课程标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var courses=document.querySelectorAll('#courseGrid .course');
+  var searchInput=document.getElementById('courseSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var resultHint=document.getElementById('resultHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    courses.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var kw=(card.getAttribute('data-keywords')+' '+card.textContent).toLowerCase();
+      var matchCat=(currentFilter==='all')||(cat===currentFilter);
+      var matchQ=(q==='')||kw.indexOf(q)>-1;
+      var ok=matchCat&&matchQ;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    if(q!==''||currentFilter!=='all'){
+      resultHint.style.display='block';
+      resultHint.textContent='共找到 '+shown+' 门符合条件的方向课程'+(q?'（关键词：'+searchInput.value.trim()+'）':'');
+    }else{
+      resultHint.style.display='none';
+    }
+    if(shown===0){
+      resultHint.style.display='block';
+      resultHint.textContent='暂时没有匹配的课程，试试“表格”“摄影”“口语”等关键词。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        var now=parseInt(btn.textContent.replace(/\D/g,''),10);
+        btn.textContent='赞 '+(now-1);
+      }else{
+        btn.classList.add('active');
+        var cur=parseInt(btn.textContent.replace(/\D/g,''),10);
+        btn.textContent='赞 '+(cur+1);
+        showToast('已为这门课程点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        btn.textContent='收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('active');
+        btn.textContent='已收藏';
+        showToast('已收藏这门课程');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 预约试听 */
+  document.getElementById('subscribeBtn').addEventListener('click',function(){
+    showToast('已记录预约意向，教务会在工作时间与你联系');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>追影网_影视资源资讯站_高清片单与观影指南</title>
+<meta name="description" content="追影网是专注影视片单推荐的资讯站，提供高分电影解析、剧集追更指南、观影清单与幕后资讯，帮你找到值得看的好作品。">
+<meta name="keywords" content="追影网,影视资源,高清片单,观影指南,电影解析">
+<meta name="author" content="追影网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zhuiying.example/">
+<meta property="og:title" content="追影网_影视资源资讯站_高清片单与观影指南">
+<meta property="og:description" content="追影网是专注影视片单推荐的资讯站，提供高分电影解析、剧集追更指南、观影清单与幕后资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "追影网",
+  "url": "https://www.zhuiying.example/",
+  "description": "追影网是专注影视片单推荐的资讯站，提供高分电影解析、剧集追更指南、观影清单与幕后资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhuiying.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "追影网",
+  "url": "https://www.zhuiying.example/",
+  "description": "追影网，专注影视片单与观影资讯的垂直内容站。",
+  "foundingDate": "2019-04-12",
+  "sameAs": []
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#154360;
+  --brand-soft:#e3eefa;
+  --accent:#e07b39;
+  --accent-soft:#fdf0e6;
+  --ink:#1c2630;
+  --ink-2:#43525f;
+  --ink-3:#6b7d8c;
+  --line:#d9e2ea;
+  --bg:#f6f9fc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,67,96,.10);
+  --shadow-hover:0 14px 34px rgba(21,67,96,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,2.8vw,2rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200}
+.skip-link:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:1px;color:var(--brand-dark);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3d9bd1);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.main-nav{margin-left:auto}
+.nav-list{list-style:none;display:flex;gap:4px;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:8px 13px;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;font-weight:600;padding:8px 14px;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:hover{background:#d3e5f6}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#123a55 0%,#1f5f8b 55%,#2f7fae 100%);
+  padding:clamp(40px,7vw,86px) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(224,123,57,.4),transparent 68%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,48px);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 span{color:#ffd9b8}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.13rem);color:#dfeaf3;max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px;padding:0;list-style:none}
+.hero-tags li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:6px 14px;border-radius:999px;font-size:.88rem}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:11px;font-weight:700;font-size:.97rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c9662a;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 24px rgba(224,123,57,.35)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#fff;color:var(--brand-dark);text-decoration:none}
+.hero-art{border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.22)}
+.hero-art img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-art figcaption{background:rgba(0,0,0,.42);color:#e9f1f7;font-size:.83rem;padding:9px 14px}
+
+/* sections */
+.section{padding:clamp(40px,6vw,72px) 0}
+.section-alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3.5vw,40px)}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:12px;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd3e4}
+.card-thumb{position:relative;overflow:hidden;background:#dde8f1}
+.card-thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:12px;top:12px;background:rgba(21,67,96,.92);color:#fff;
+  font-size:.76rem;font-weight:700;padding:4px 10px;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.45em;font-size:1.08rem}
+.card-body h3 a{color:var(--ink)}
+.card-body h3 a:hover{color:var(--brand)}
+.card-meta{font-size:.82rem;color:var(--ink-3);margin-bottom:.7em;display:flex;gap:10px;flex-wrap:wrap}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:1em}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:12px;border-top:1px dashed var(--line)}
+.tag{font-size:.78rem;color:var(--brand-dark);background:var(--brand-soft);padding:3px 10px;border-radius:999px;border:1px solid #cfe2f2}
+.tool-btn{
+  background:#f0f5fa;border:1px solid var(--line);color:var(--ink-2);
+  font-size:.82rem;padding:6px 12px;border-radius:999px;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;display:inline-flex;align-items:center;gap:5px;
+}
+.tool-btn:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#bcd3e4}
+.tool-btn:active{transform:scale(.96)}
+.tool-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tool-btn.faved{background:var(--accent-soft);border-color:#f0c6a3;color:#a9531c}
+.tool-btn.faved:hover{background:#fbe3cf;color:#8c4315}
+
+/* filter & search */
+.filter-bar{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 18px;margin-bottom:26px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;
+  box-shadow:var(--shadow);
+}
+.search-wrap{position:relative;flex:1 1 240px;min-width:200px}
+.search-wrap input{
+  width:100%;padding:11px 14px 11px 38px;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;color:var(--ink);background:#fbfdff;transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,95,139,.18)}
+.search-wrap .icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+.chip-group{display:flex;gap:8px;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  font-size:.86rem;padding:7px 15px;border-radius:999px;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.result-count{font-size:.87rem;color:var(--ink-3);margin-left:auto}
+.empty-hint{
+  display:none;text-align:center;padding:36px 20px;color:var(--ink-3);
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-hint.show{display:block}
+
+/* list rows */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.news-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px 20px;
+  display:flex;gap:16px;align-items:flex-start;transition:box-shadow .2s,transform .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateX(4px);border-color:#bcd3e4}
+.news-date{
+  flex:0 0 auto;background:var(--brand-soft);color:var(--brand-dark);border-radius:10px;
+  padding:8px 10px;text-align:center;min-width:66px;line-height:1.2;
+}
+.news-date b{display:block;font-size:1.15rem}
+.news-date span{font-size:.72rem;color:var(--ink-3)}
+.news-body h3{font-size:1rem;margin-bottom:.3em}
+.news-body h3 a{color:var(--ink)}
+.news-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* about / stats */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,52px);align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.split figure figcaption{background:var(--white);font-size:.83rem;color:var(--ink-3);padding:10px 14px;border-top:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px 14px;text-align:center;transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--white);margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:17px 46px 17px 20px;position:relative;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;line-height:1.5;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;color:var(--brand);transition:transform .25s;line-height:1;
+}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:18px}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,#154360,#2f7fae);color:#fff;border-radius:20px;
+  padding:clamp(28px,5vw,52px);display:grid;grid-template-columns:1.4fr .6fr;gap:28px;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:#dce9f3;margin-bottom:0}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+
+/* footer */
+.site-footer{background:#102d40;color:#c3d6e3;padding:clamp(36px,5vw,58px) 0 22px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:clamp(20px,3vw,40px)}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9em}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.site-footer a{color:#c3d6e3}
+.site-footer a:hover,.site-footer a:focus-visible{color:#ffd9b8;text-decoration:underline}
+.footer-about p{color:#a8c1d2;margin-bottom:1em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#8fadc2;font-size:.83rem;
+}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#154360;color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 28px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--white);color:var(--brand-dark);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .25s,transform .2s;
+  z-index:250;
+}
+#backTop.show{opacity:1;visibility:visible}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-soft)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,45,64,.6);display:none;place-items:center;padding:20px;z-index:400;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--white);border-radius:16px;max-width:520px;width:100%;padding:26px 26px 22px;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5em}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal label{display:block;font-size:.88rem;font-weight:600;margin:14px 0 6px;color:var(--ink-2)}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-family:inherit;font-size:.93rem;
+  background:#fbfdff;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,95,139,.16)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
+.btn-sm{padding:9px 18px;font-size:.9rem;border-radius:9px}
+.btn-line{background:#f0f5fa;border:1px solid var(--line);color:var(--ink-2)}
+.btn-line:hover{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-art{max-width:600px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  .main-nav{
+    width:100%;margin-left:0;display:none;padding-bottom:10px;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:2px;width:100%}
+  .nav-list a{padding:11px 14px;font-size:.98rem;border-radius:9px}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr);gap:10px}
+  .stat{padding:12px 8px}
+  .news-item{flex-direction:row;padding:14px 15px;gap:12px}
+  .news-date{min-width:58px;padding:7px 8px}
+  .result-count{margin-left:0;width:100%}
+  #backTop{right:14px;bottom:14px}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero-tags li{font-size:.8rem}
+  .cta-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="追影网首页">
+      <span class="logo-mark" aria-hidden="true">追</span>追影网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#pick">本期片单</a></li>
+        <li><a href="#guides">观影指南</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#news">影讯速递</a></li>
+        <li><a href="#about">关于追影</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>在<span>追影网</span>，找到下一部值得熬夜看完的作品</h1>
+        <p class="hero-lead">追影网是一份写给普通观众的光影清单：从院线新片到口碑剧集，从类型解析到幕后故事，我们把「看什么、怎么挑、值不值」讲清楚，让每一次打开屏幕都不踩空。</p>
+        <ul class="hero-tags">
+          <li>高分片单推荐</li>
+          <li>类型与导演解析</li>
+          <li>剧集追更日历</li>
+          <li>幕后与选角资讯</li>
+        </ul>
+        <a class="btn btn-primary" href="#pick">浏览本期片单</a>
+        <a class="btn btn-ghost" href="#guides" style="margin-left:10px">查看观影指南</a>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院内的大银幕与整齐排列的红色座椅，适合作为影视资讯站的首页配图" loading="eager" width="900" height="620">
+        <figcaption>追影网 · 影院观察：把银幕上的故事，讲成可用的观影参考</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="pick">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">本期片单</span>
+        <h2>六部值得排进周末的电影：类型各异的观影选择</h2>
+        <p>追影网的片单不按票房排队，而是按「看完之后会想和人聊两句」来挑选。下面这几部覆盖悬疑、家庭、纪录与动画，适合不同心情的晚上。可以先用标签筛选，再慢慢看简介。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-wrap">
+          <span class="icon" aria-hidden="true">🔍</span>
+          <label for="searchInput" class="skip-link">搜索片单</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、类型或导演，例如：悬疑" autocomplete="off">
+        </div>
+        <div class="chip-group" id="chipGroup" role="group" aria-label="按类型筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="悬疑">悬疑</button>
+          <button class="chip" data-filter="剧情">剧情</button>
+          <button class="chip" data-filter="纪录">纪录</button>
+          <button class="chip" data-filter="动画">动画</button>
+        </div>
+        <span class="result-count" id="resultCount" aria-live="polite">共 6 部</span>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-type="悬疑" data-text="雾港来信 悬疑 程亦安 小镇 推理">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="雨夜霓虹下的城市街道，用于悬疑电影《雾港来信》的配图" loading="lazy" width="700" height="394">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>《雾港来信》</h3>
+            <div class="card-meta"><span>导演：程亦安</span><span>127 分钟</span></div>
+            <p>一封寄错地址的旧信，牵出滨海小城二十年的沉默。全片几乎没有配乐，靠雨声与脚步声推进，适合喜欢慢慢拼图式叙事的观众。</p>
+            <div class="card-foot">
+              <span class="tag">小镇推理</span>
+              <button class="tool-btn js-like" data-count="128" aria-label="点赞《雾港来信》">👍 <span>128</span></button>
+              <button class="tool-btn js-fav" aria-pressed="false" aria-label="收藏《雾港来信》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-text="长夜厨房 剧情 苏黎 家庭 亲情 美食">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=700&q=70" alt="夜晚温暖灯光下的家庭厨房，用于剧情片《长夜厨房》的配图" loading="lazy" width="700" height="394">
+            <span class="badge">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>《长夜厨房》</h3>
+            <div class="card-meta"><span>导演：苏黎</span><span>113 分钟</span></div>
+            <p>一家深夜营业的小馆，三对关系紧张的家人。食物不是噱头，而是他们唯一还能坐下来的理由。追影网编辑部公认的年度「后劲最大」影片之一。</p>
+            <div class="card-foot">
+              <span class="tag">家庭关系</span>
+              <button class="tool-btn js-like" data-count="214" aria-label="点赞《长夜厨房》">👍 <span>214</span></button>
+              <button class="tool-btn js-fav" aria-pressed="false" aria-label="收藏《长夜厨房》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录" data-text="山脊之上 纪录 何岸 自然 登山 人文">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=700&q=70" alt="云雾缭绕的山脊与远行者剪影，用于纪录片《山脊之上》的配图" loading="lazy" width="700" height="394">
+            <span class="badge">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>《山脊之上》</h3>
+            <div class="card-meta"><span>导演：何岸</span><span>96 分钟</span></div>
+            <p>跟拍三位高山向导整整四年。它没有把山拍成背景板，而是把人的犹豫、恐惧和责任感放进同一条路里。适合大屏观看，摄影值得单独拿出来说。</p>
+            <div class="card-foot">
+              <span class="tag">自然人文</span>
+              <button class="tool-btn js-like" data-count="87" aria-label="点赞《山脊之上》">👍 <span>87</span></button>
+              <button class="tool-btn js-fav" aria-pressed="false" aria-label="收藏《山脊之上》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-text="纸月亮 动画 林知远 成长 奇幻 手绘">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="胶片与光影质感画面，用于手绘动画《纸月亮》的配图" loading="lazy" width="700" height="394">
+            <span class="badge">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>《纸月亮》</h3>
+            <div class="card-meta"><span>导演：林知远</span><span>104 分钟</span></div>
+            <p>手绘质感的成长故事，讲述一个总把心事折进纸里的孩子。色彩克制、节奏轻缓，适合亲子同看，也适合成人在疲惫的夜里重新看一遍。</p>
+            <div class="card-foot">
+              <span class="tag">手绘成长</span>
+              <button class="tool-btn js-like" data-count="176" aria-label="点赞《纸月亮》">👍 <span>176</span></button>
+              <button class="tool-btn js-fav" aria-pressed="false" aria-label="收藏《纸月亮》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-text="回声档案 悬疑 罗启 罪案 记忆 都市">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=700&q=70" alt="堆叠的旧档案与唱片，用于悬疑剧《回声档案》的配图" loading="lazy" width="700" height="394">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>《回声档案》</h3>
+            <div class="card-meta"><span>导演：罗启</span><span>6 集 · 单集 45 分钟</span></div>
+            <p>以声音为线索的都市罪案剧，主角是听力过人的档案整理员。每集结尾都留一个声音彩蛋，追影网会同步更新逐集的线索梳理，适合边看边讨论。</p>
+            <div class="card-foot">
+              <span class="tag">都市罪案</span>
+              <button class="tool-btn js-like" data-count="342" aria-label="点赞《回声档案》">👍 <span>342</span></button>
+              <button class="tool-btn js-fav" aria-pressed="false" aria-label="收藏《回声档案》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-text="候鸟车站 剧情 沈牧 公路 群像 温情">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="黄昏时分的车站站台与远方列车，用于剧情片《候鸟车站》的配图" loading="lazy" width="700" height="394">
+            <span class="badge">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>《候鸟车站》</h3>
+            <div class="card-meta"><span>导演：沈牧</span><span>118 分钟</span></div>
+            <p>一个即将关闭的小站，六段短暂相遇。影片用极少的台词讲分别，尾段的长镜头被不少观众称为「年度最难忍住的一场戏」。</p>
+            <div class="card-foot">
+              <span class="tag">公路群像</span>
+              <button class="tool-btn js-like" data-count="158" aria-label="点赞《候鸟车站》">👍 <span>158</span></button>
+              <button class="tool-btn js-fav" aria-pressed="false" aria-label="收藏《候鸟车站》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-hint" id="emptyHint">没有匹配的影片，换个关键词或选择「全部」试试。</div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="guides">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观影指南</span>
+        <h2>怎么挑片、怎么看、怎么聊：三条实用建议</h2>
+        <p>追影网一直觉得，观影体验有一半发生在开场之前。准备工作做得对，同一部电影能多看出两层意思。以下三条是我们反复验证过的方法。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="电影院放映厅内的观众座椅与银幕光束，作为选片指南配图" loading="lazy" width="700" height="394">
+            <span class="badge">选片</span>
+          </div>
+          <div class="card-body">
+            <h3>先看「谁在讲故事」，再看故事</h3>
+            <p>选片时不妨先确认导演与编剧的组合。擅长结构的导演会把答案藏在剪辑里，擅长人物的编剧则更在意关系变化。追影网的片单页会标注主创信息，帮助你在三分钟内判断这部作品是否合口味。</p>
+            <div class="card-foot"><span class="tag">主创判断</span><span class="card-meta" style="margin:0">约 4 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="暗色影院中亮起的大银幕，作为观影环境指南配图" loading="lazy" width="700" height="394">
+            <span class="badge">环境</span>
+          </div>
+          <div class="card-body">
+            <h3>给电影一段不被打断的时间</h3>
+            <p>悬疑与纪录尤其怕中断。把手机调成静音、把字幕保持原声，是成本最低的沉浸方式。如果只能分次观看，建议在章节转场处暂停，而不是在情绪高点切断，这样第二天更容易接上节奏。</p>
+            <div class="card-foot"><span class="tag">沉浸方法</span><span class="card-meta" style="margin:0">约 3 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=70" alt="观众在映后交流讨论的场景，作为观影讨论指南配图" loading="lazy" width="700" height="394">
+            <span class="badge">讨论</span>
+          </div>
+          <div class="card-body">
+            <h3>用「一个问题」开启映后交流</h3>
+            <p>与其问「好看吗」，不如问「哪个镜头你到现在还记得」。具体的问题会带来具体的回答，也更容易发现别人与你看到的不同细节。追影网的每篇解析末尾都留了一个讨论问题，欢迎带着它去看片。</p>
+            <div class="card-foot"><span class="tag">映后交流</span><span class="card-meta" style="margin:0">约 3 分钟阅读</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insight">
+    <div class="container split">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand);background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:12px">深度解析</span>
+        <h2>追影网为什么坚持写「解析」而不只是打分</h2>
+        <p>一个分数只能告诉你别人怎么想，解析才能告诉你自己可能在意什么。追影网的编辑团队由影迷、编剧练习生和影视专业学生组成，我们习惯把一部作品拆成叙事结构、视听语言与情绪落点三个层面来看，再把术语翻译成日常语言。</p>
+        <p>比如讨论《雾港来信》，我们不会只说「氛围好」，而是会指出它在第 37 分钟用一次静音处理替换了原本的配乐提示，让观众和主角同时失去判断依据。这样的细节，才是决定一部悬疑片耐不耐看的关键。同样地，谈《长夜厨房》时，我们会把三顿饭的菜单顺序列出来，因为那正是三段关系的温度曲线。</p>
+        <p>解析不是过度解读，而是把观看经验整理成可复用的方法。追影网希望读者看完一篇分析之后，下一次自己就能发现类似的线索，而不是永远等着别人来给答案。</p>
+        <div class="stats">
+          <div class="stat"><b>1,860+</b><span>收录片目</span></div>
+          <div class="stat"><b>420+</b><span>原创解析</span></div>
+          <div class="stat"><b>7 年</b><span>持续更新</span></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="电影剪辑室的监视器与工作台，代表追影网的影片解析工作场景" loading="lazy" width="800" height="600">
+        <figcaption>追影网编辑室：逐帧拆分镜头，是为了让讨论落在具体画面上</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影讯速递</span>
+        <h2>近期值得留意的影视动态</h2>
+        <p>以下为追影网整理的近期行业与作品动态，按时间倒序排列，方便你快速掌握正在发生的事。</p>
+      </div>
+      <ul class="news-list">
+        <li class="news-item">
+          <div class="news-date"><b>03</b><span>12月</span></div>
+          <div class="news-body">
+            <h3><a href="#pick">《回声档案》公布第二季制作计划，声音线索将扩展至城市地铁系统</a></h3>
+            <p>主创在映后交流中提到，新一季会保留「每集一个声音彩蛋」的结构，并把调查范围从档案馆推向更开放的公共空间。追影网将跟进逐集线索整理。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <div class="news-date"><b>28</b><span>11月</span></div>
+          <div class="news-body">
+            <h3><a href="#pick">纪录片《山脊之上》加开专场，高山向导映后分享会同步开放报名</a></h3>
+            <p>影片上映四周后仍保持较高上座率，发行方决定加开周末专场。追影网提醒，映后分享会名额有限，建议提前到场。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <div class="news-date"><b>21</b><span>11月</span></div>
+          <div class="news-body">
+            <h3><a href="#pick">手绘动画《纸月亮》发布幕后特辑，公开三分钟长镜头的绘制过程</a></h3>
+            <p>特辑展示了原画团队如何用连续手绘完成一段月夜奔跑。追影网认为，这段长镜头是全片情绪最饱满的部分，值得单独回看。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <div class="news-date"><b>12</b><span>11月</span></div>
+          <div class="news-body">
+            <h3><a href="#guides">多家影院试点「静音场」，观影环境讨论再次升温</a></h3>
+            <p>部分影院开始试行全程禁止使用手机的放映场次。追影网在观影指南中补充了相关建议，帮助观众选择更适合自己的场次。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于追影</span>
+        <h2>追影网是一个怎样的地方</h2>
+        <p>追影网从 2019 年开始更新，最初只是几位影迷共享的观影笔记，如今已整理成一份持续维护的影视内容档案。我们不提供播放服务，也不做资源搬运，只把「看什么」和「为什么值得看」写扎实。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>我们做什么</h3>
+            <p>追影网的核心工作是筛选与解读。每周我们会从院线、影展与流媒体上线作品中挑出值得关注的部分，补充主创背景、类型定位与观看建议；对重要作品，再追加一篇结构化的深度解析。</p>
+            <p>此外，追影网维护着一份持续更新的观影清单，按类型、情绪与时长分类，方便读者在碎片时间里快速做决定。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>我们的原则</h3>
+            <p>第一，不剧透关键转折，解析以方法为主；第二，不把评分当结论，分数只作为参考之一；第三，尊重创作者，讨论作品而非攻击个人；第四，所有配图与信息注明来源与用途。</p>
+            <p>如果你在追影网看到与你观感不同的判断，欢迎把它当作一次对话的开始，而不是终点。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于追影网的常见疑问</h2>
+        <p>点击问题即可展开回答。若仍有疑问，可通过页脚的联系方式与我们沟通。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">追影网提供在线播放或下载吗？</button>
+          <div class="faq-a"><p>不提供。追影网是影视资讯与观影指南类内容站，只做片单推荐、作品解析与行业动态整理，不涉及任何播放、下载或资源存储服务。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单里的评分和推荐依据是什么？</button>
+          <div class="faq-a"><p>追影网的推荐综合了编辑观影笔记、叙事完成度、视听呈现与讨论价值四项维度，不单纯依据热度。卡片上的点赞数字代表读者反馈，会随时间变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿自己的影评吗？</button>
+          <div class="faq-a"><p>可以。我们欢迎有具体观察的影评，尤其是能落到镜头、台词或结构层面的分析。页面右下角的「投稿」入口可提交作品简介与联系方式，编辑会在阅读后回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">解析文章会剧透吗？</button>
+          <div class="faq-a"><p>追影网的解析默认避开关键反转，涉及重要情节时会提前标注提示。我们更希望文章能帮你在观看前建立预期，观看后发现此前忽略的细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何第一时间看到新片单？</button>
+          <div class="faq-a"><p>本期片单与影讯速递会持续更新。你可以收藏感兴趣的影片卡片，也可以复制页面链接分享给一起看电影的朋友，方便下次直接回到对应板块。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把下一部电影，交给一份靠谱的清单</h2>
+          <p>收藏你感兴趣的影片、把页面分享给同好，或者直接投稿你的观影笔记。追影网会继续把每一条推荐写得具体、可验证。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary btn-sm" id="copyLink">复制页面链接</button>
+          <button class="btn btn-ghost btn-sm" id="openSubmit">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>追影网</h4>
+        <p>专注影视片单推荐与观影指南的内容站，用具体的解析帮助观众做出更好的观影选择。追影网不提供播放与下载服务。</p>
+        <p style="font-size:.83rem;color:#8fadc2">联系邮箱：hello@zhuiying.example</p>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#pick">本期片单</a></li>
+          <li><a href="#guides">观影指南</a></li>
+          <li><a href="#insight">深度解析</a></li>
+          <li><a href="#news">影讯速递</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#about">追影网简介</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影关键词</h4>
+        <ul>
+          <li><a href="#pick">高分片单推荐</a></li>
+          <li><a href="#pick">悬疑剧集追更</a></li>
+          <li><a href="#guides">映后讨论方法</a></li>
+          <li><a href="#news">影视幕后资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 追影网 · 影视资讯与观影指南</span>
+      <span>页面内容为编辑整理，配图来自公开图库</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>欢迎向追影网投递影评或片单。请在下方留下作品简介与联系方式，编辑会尽快阅读。</p>
+    <label for="submitName">你的称呼</label>
+    <input id="submitName" type="text" placeholder="例如：影迷小周">
+    <label for="submitText">影评或片单简介</label>
+    <textarea id="submitText" rows="4" placeholder="简单说明你想投稿的内容方向与核心观点"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-line btn-sm" id="closeSubmit">关闭</button>
+      <button class="btn btn-primary btn-sm" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 搜索与标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var chipGroup = document.getElementById('chipGroup');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var typeOk = (currentType === 'all' || type === currentType);
+      var textOk = (q === '' || text.indexOf(q) !== -1);
+      var show = typeOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共 ' + visible + ' 部';
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chipGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chipGroup.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    btn.classList.add('active');
+    currentType = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('active')){
+        n = n - 1;
+        btn.classList.remove('active');
+      } else {
+        n = n + 1;
+        btn.classList.add('active');
+        showToast('已点赞，感谢你的反馈');
+      }
+      if(n < 0) n = 0;
+      span.textContent = n;
+    });
+  });
+
+  document.querySelectorAll('.js-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入你的收藏清单' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 投稿弹窗
+  var submitModal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var sendSubmit = document.getElementById('sendSubmit');
+
+  openSubmit.addEventListener('click', function(){
+    submitModal.classList.add('show');
+    document.getElementById('submitName').focus();
+  });
+  closeSubmit.addEventListener('click', function(){
+    submitModal.classList.remove('show');
+  });
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal) submitModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') submitModal.classList.remove('show');
+  });
+  sendSubmit.addEventListener('click', function(){
+    var name = document.getElementById('submitName').value.trim();
+    var text = document.getElementById('submitText').value.trim();
+    if(!name || !text){
+      showToast('请填写称呼与内容简介');
+      return;
+    }
+    submitModal.classList.remove('show');
+    document.getElementById('submitName').value = '';
+    document.getElementById('submitText').value = '';
+    showToast('投稿已提交，感谢你的分享');
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
